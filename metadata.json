@@ -1,0 +1,1188 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-02-02T04:00:12Z",
+  "totalChunks": 168,
+  "wordsPerChunk": 2000,
+  "totalWords": 335690,
+  "bundledWords": 2000,
+  "cdnWords": 333690,
+  "source": "Wiktionary",
+  "chunks": [
+    {
+      "chunkId": 0,
+      "filename": "chunk-0-bundled.json",
+      "wordCount": 2000,
+      "description": "Most common French words (1-2000) - Bundled with app",
+      "source": "bundled"
+    },
+    {
+      "chunkId": 1,
+      "filename": "chunk-1.json",
+      "wordCount": 2000,
+      "description": "French words 2001-4000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 2,
+      "filename": "chunk-2.json",
+      "wordCount": 2000,
+      "description": "French words 4001-6000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 3,
+      "filename": "chunk-3.json",
+      "wordCount": 2000,
+      "description": "French words 6001-8000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 4,
+      "filename": "chunk-4.json",
+      "wordCount": 2000,
+      "description": "French words 8001-10000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 5,
+      "filename": "chunk-5.json",
+      "wordCount": 2000,
+      "description": "French words 10001-12000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 6,
+      "filename": "chunk-6.json",
+      "wordCount": 2000,
+      "description": "French words 12001-14000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 7,
+      "filename": "chunk-7.json",
+      "wordCount": 2000,
+      "description": "French words 14001-16000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 8,
+      "filename": "chunk-8.json",
+      "wordCount": 2000,
+      "description": "French words 16001-18000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 9,
+      "filename": "chunk-9.json",
+      "wordCount": 2000,
+      "description": "French words 18001-20000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 10,
+      "filename": "chunk-10.json",
+      "wordCount": 2000,
+      "description": "French words 20001-22000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 11,
+      "filename": "chunk-11.json",
+      "wordCount": 2000,
+      "description": "French words 22001-24000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 12,
+      "filename": "chunk-12.json",
+      "wordCount": 2000,
+      "description": "French words 24001-26000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 13,
+      "filename": "chunk-13.json",
+      "wordCount": 2000,
+      "description": "French words 26001-28000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 14,
+      "filename": "chunk-14.json",
+      "wordCount": 2000,
+      "description": "French words 28001-30000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 15,
+      "filename": "chunk-15.json",
+      "wordCount": 2000,
+      "description": "French words 30001-32000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 16,
+      "filename": "chunk-16.json",
+      "wordCount": 2000,
+      "description": "French words 32001-34000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 17,
+      "filename": "chunk-17.json",
+      "wordCount": 2000,
+      "description": "French words 34001-36000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 18,
+      "filename": "chunk-18.json",
+      "wordCount": 2000,
+      "description": "French words 36001-38000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 19,
+      "filename": "chunk-19.json",
+      "wordCount": 2000,
+      "description": "French words 38001-40000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 20,
+      "filename": "chunk-20.json",
+      "wordCount": 2000,
+      "description": "French words 40001-42000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 21,
+      "filename": "chunk-21.json",
+      "wordCount": 2000,
+      "description": "French words 42001-44000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 22,
+      "filename": "chunk-22.json",
+      "wordCount": 2000,
+      "description": "French words 44001-46000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 23,
+      "filename": "chunk-23.json",
+      "wordCount": 2000,
+      "description": "French words 46001-48000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 24,
+      "filename": "chunk-24.json",
+      "wordCount": 2000,
+      "description": "French words 48001-50000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 25,
+      "filename": "chunk-25.json",
+      "wordCount": 2000,
+      "description": "French words 50001-52000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 26,
+      "filename": "chunk-26.json",
+      "wordCount": 2000,
+      "description": "French words 52001-54000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 27,
+      "filename": "chunk-27.json",
+      "wordCount": 2000,
+      "description": "French words 54001-56000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 28,
+      "filename": "chunk-28.json",
+      "wordCount": 2000,
+      "description": "French words 56001-58000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 29,
+      "filename": "chunk-29.json",
+      "wordCount": 2000,
+      "description": "French words 58001-60000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 30,
+      "filename": "chunk-30.json",
+      "wordCount": 2000,
+      "description": "French words 60001-62000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 31,
+      "filename": "chunk-31.json",
+      "wordCount": 2000,
+      "description": "French words 62001-64000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 32,
+      "filename": "chunk-32.json",
+      "wordCount": 2000,
+      "description": "French words 64001-66000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 33,
+      "filename": "chunk-33.json",
+      "wordCount": 2000,
+      "description": "French words 66001-68000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 34,
+      "filename": "chunk-34.json",
+      "wordCount": 2000,
+      "description": "French words 68001-70000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 35,
+      "filename": "chunk-35.json",
+      "wordCount": 2000,
+      "description": "French words 70001-72000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 36,
+      "filename": "chunk-36.json",
+      "wordCount": 2000,
+      "description": "French words 72001-74000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 37,
+      "filename": "chunk-37.json",
+      "wordCount": 2000,
+      "description": "French words 74001-76000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 38,
+      "filename": "chunk-38.json",
+      "wordCount": 2000,
+      "description": "French words 76001-78000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 39,
+      "filename": "chunk-39.json",
+      "wordCount": 2000,
+      "description": "French words 78001-80000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 40,
+      "filename": "chunk-40.json",
+      "wordCount": 2000,
+      "description": "French words 80001-82000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 41,
+      "filename": "chunk-41.json",
+      "wordCount": 2000,
+      "description": "French words 82001-84000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 42,
+      "filename": "chunk-42.json",
+      "wordCount": 2000,
+      "description": "French words 84001-86000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 43,
+      "filename": "chunk-43.json",
+      "wordCount": 2000,
+      "description": "French words 86001-88000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 44,
+      "filename": "chunk-44.json",
+      "wordCount": 2000,
+      "description": "French words 88001-90000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 45,
+      "filename": "chunk-45.json",
+      "wordCount": 2000,
+      "description": "French words 90001-92000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 46,
+      "filename": "chunk-46.json",
+      "wordCount": 2000,
+      "description": "French words 92001-94000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 47,
+      "filename": "chunk-47.json",
+      "wordCount": 2000,
+      "description": "French words 94001-96000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 48,
+      "filename": "chunk-48.json",
+      "wordCount": 2000,
+      "description": "French words 96001-98000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 49,
+      "filename": "chunk-49.json",
+      "wordCount": 2000,
+      "description": "French words 98001-100000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 50,
+      "filename": "chunk-50.json",
+      "wordCount": 2000,
+      "description": "French words 100001-102000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 51,
+      "filename": "chunk-51.json",
+      "wordCount": 2000,
+      "description": "French words 102001-104000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 52,
+      "filename": "chunk-52.json",
+      "wordCount": 2000,
+      "description": "French words 104001-106000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 53,
+      "filename": "chunk-53.json",
+      "wordCount": 2000,
+      "description": "French words 106001-108000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 54,
+      "filename": "chunk-54.json",
+      "wordCount": 2000,
+      "description": "French words 108001-110000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 55,
+      "filename": "chunk-55.json",
+      "wordCount": 2000,
+      "description": "French words 110001-112000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 56,
+      "filename": "chunk-56.json",
+      "wordCount": 2000,
+      "description": "French words 112001-114000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 57,
+      "filename": "chunk-57.json",
+      "wordCount": 2000,
+      "description": "French words 114001-116000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 58,
+      "filename": "chunk-58.json",
+      "wordCount": 2000,
+      "description": "French words 116001-118000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 59,
+      "filename": "chunk-59.json",
+      "wordCount": 2000,
+      "description": "French words 118001-120000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 60,
+      "filename": "chunk-60.json",
+      "wordCount": 2000,
+      "description": "French words 120001-122000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 61,
+      "filename": "chunk-61.json",
+      "wordCount": 2000,
+      "description": "French words 122001-124000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 62,
+      "filename": "chunk-62.json",
+      "wordCount": 2000,
+      "description": "French words 124001-126000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 63,
+      "filename": "chunk-63.json",
+      "wordCount": 2000,
+      "description": "French words 126001-128000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 64,
+      "filename": "chunk-64.json",
+      "wordCount": 2000,
+      "description": "French words 128001-130000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 65,
+      "filename": "chunk-65.json",
+      "wordCount": 2000,
+      "description": "French words 130001-132000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 66,
+      "filename": "chunk-66.json",
+      "wordCount": 2000,
+      "description": "French words 132001-134000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 67,
+      "filename": "chunk-67.json",
+      "wordCount": 2000,
+      "description": "French words 134001-136000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 68,
+      "filename": "chunk-68.json",
+      "wordCount": 2000,
+      "description": "French words 136001-138000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 69,
+      "filename": "chunk-69.json",
+      "wordCount": 2000,
+      "description": "French words 138001-140000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 70,
+      "filename": "chunk-70.json",
+      "wordCount": 2000,
+      "description": "French words 140001-142000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 71,
+      "filename": "chunk-71.json",
+      "wordCount": 2000,
+      "description": "French words 142001-144000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 72,
+      "filename": "chunk-72.json",
+      "wordCount": 2000,
+      "description": "French words 144001-146000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 73,
+      "filename": "chunk-73.json",
+      "wordCount": 2000,
+      "description": "French words 146001-148000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 74,
+      "filename": "chunk-74.json",
+      "wordCount": 2000,
+      "description": "French words 148001-150000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 75,
+      "filename": "chunk-75.json",
+      "wordCount": 2000,
+      "description": "French words 150001-152000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 76,
+      "filename": "chunk-76.json",
+      "wordCount": 2000,
+      "description": "French words 152001-154000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 77,
+      "filename": "chunk-77.json",
+      "wordCount": 2000,
+      "description": "French words 154001-156000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 78,
+      "filename": "chunk-78.json",
+      "wordCount": 2000,
+      "description": "French words 156001-158000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 79,
+      "filename": "chunk-79.json",
+      "wordCount": 2000,
+      "description": "French words 158001-160000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 80,
+      "filename": "chunk-80.json",
+      "wordCount": 2000,
+      "description": "French words 160001-162000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 81,
+      "filename": "chunk-81.json",
+      "wordCount": 2000,
+      "description": "French words 162001-164000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 82,
+      "filename": "chunk-82.json",
+      "wordCount": 2000,
+      "description": "French words 164001-166000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 83,
+      "filename": "chunk-83.json",
+      "wordCount": 2000,
+      "description": "French words 166001-168000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 84,
+      "filename": "chunk-84.json",
+      "wordCount": 2000,
+      "description": "French words 168001-170000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 85,
+      "filename": "chunk-85.json",
+      "wordCount": 2000,
+      "description": "French words 170001-172000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 86,
+      "filename": "chunk-86.json",
+      "wordCount": 2000,
+      "description": "French words 172001-174000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 87,
+      "filename": "chunk-87.json",
+      "wordCount": 2000,
+      "description": "French words 174001-176000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 88,
+      "filename": "chunk-88.json",
+      "wordCount": 2000,
+      "description": "French words 176001-178000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 89,
+      "filename": "chunk-89.json",
+      "wordCount": 2000,
+      "description": "French words 178001-180000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 90,
+      "filename": "chunk-90.json",
+      "wordCount": 2000,
+      "description": "French words 180001-182000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 91,
+      "filename": "chunk-91.json",
+      "wordCount": 2000,
+      "description": "French words 182001-184000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 92,
+      "filename": "chunk-92.json",
+      "wordCount": 2000,
+      "description": "French words 184001-186000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 93,
+      "filename": "chunk-93.json",
+      "wordCount": 2000,
+      "description": "French words 186001-188000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 94,
+      "filename": "chunk-94.json",
+      "wordCount": 2000,
+      "description": "French words 188001-190000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 95,
+      "filename": "chunk-95.json",
+      "wordCount": 2000,
+      "description": "French words 190001-192000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 96,
+      "filename": "chunk-96.json",
+      "wordCount": 2000,
+      "description": "French words 192001-194000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 97,
+      "filename": "chunk-97.json",
+      "wordCount": 2000,
+      "description": "French words 194001-196000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 98,
+      "filename": "chunk-98.json",
+      "wordCount": 2000,
+      "description": "French words 196001-198000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 99,
+      "filename": "chunk-99.json",
+      "wordCount": 2000,
+      "description": "French words 198001-200000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 100,
+      "filename": "chunk-100.json",
+      "wordCount": 2000,
+      "description": "French words 200001-202000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 101,
+      "filename": "chunk-101.json",
+      "wordCount": 2000,
+      "description": "French words 202001-204000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 102,
+      "filename": "chunk-102.json",
+      "wordCount": 2000,
+      "description": "French words 204001-206000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 103,
+      "filename": "chunk-103.json",
+      "wordCount": 2000,
+      "description": "French words 206001-208000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 104,
+      "filename": "chunk-104.json",
+      "wordCount": 2000,
+      "description": "French words 208001-210000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 105,
+      "filename": "chunk-105.json",
+      "wordCount": 2000,
+      "description": "French words 210001-212000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 106,
+      "filename": "chunk-106.json",
+      "wordCount": 2000,
+      "description": "French words 212001-214000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 107,
+      "filename": "chunk-107.json",
+      "wordCount": 2000,
+      "description": "French words 214001-216000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 108,
+      "filename": "chunk-108.json",
+      "wordCount": 2000,
+      "description": "French words 216001-218000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 109,
+      "filename": "chunk-109.json",
+      "wordCount": 2000,
+      "description": "French words 218001-220000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 110,
+      "filename": "chunk-110.json",
+      "wordCount": 2000,
+      "description": "French words 220001-222000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 111,
+      "filename": "chunk-111.json",
+      "wordCount": 2000,
+      "description": "French words 222001-224000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 112,
+      "filename": "chunk-112.json",
+      "wordCount": 2000,
+      "description": "French words 224001-226000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 113,
+      "filename": "chunk-113.json",
+      "wordCount": 2000,
+      "description": "French words 226001-228000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 114,
+      "filename": "chunk-114.json",
+      "wordCount": 2000,
+      "description": "French words 228001-230000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 115,
+      "filename": "chunk-115.json",
+      "wordCount": 2000,
+      "description": "French words 230001-232000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 116,
+      "filename": "chunk-116.json",
+      "wordCount": 2000,
+      "description": "French words 232001-234000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 117,
+      "filename": "chunk-117.json",
+      "wordCount": 2000,
+      "description": "French words 234001-236000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 118,
+      "filename": "chunk-118.json",
+      "wordCount": 2000,
+      "description": "French words 236001-238000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 119,
+      "filename": "chunk-119.json",
+      "wordCount": 2000,
+      "description": "French words 238001-240000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 120,
+      "filename": "chunk-120.json",
+      "wordCount": 2000,
+      "description": "French words 240001-242000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 121,
+      "filename": "chunk-121.json",
+      "wordCount": 2000,
+      "description": "French words 242001-244000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 122,
+      "filename": "chunk-122.json",
+      "wordCount": 2000,
+      "description": "French words 244001-246000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 123,
+      "filename": "chunk-123.json",
+      "wordCount": 2000,
+      "description": "French words 246001-248000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 124,
+      "filename": "chunk-124.json",
+      "wordCount": 2000,
+      "description": "French words 248001-250000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 125,
+      "filename": "chunk-125.json",
+      "wordCount": 2000,
+      "description": "French words 250001-252000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 126,
+      "filename": "chunk-126.json",
+      "wordCount": 2000,
+      "description": "French words 252001-254000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 127,
+      "filename": "chunk-127.json",
+      "wordCount": 2000,
+      "description": "French words 254001-256000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 128,
+      "filename": "chunk-128.json",
+      "wordCount": 2000,
+      "description": "French words 256001-258000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 129,
+      "filename": "chunk-129.json",
+      "wordCount": 2000,
+      "description": "French words 258001-260000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 130,
+      "filename": "chunk-130.json",
+      "wordCount": 2000,
+      "description": "French words 260001-262000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 131,
+      "filename": "chunk-131.json",
+      "wordCount": 2000,
+      "description": "French words 262001-264000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 132,
+      "filename": "chunk-132.json",
+      "wordCount": 2000,
+      "description": "French words 264001-266000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 133,
+      "filename": "chunk-133.json",
+      "wordCount": 2000,
+      "description": "French words 266001-268000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 134,
+      "filename": "chunk-134.json",
+      "wordCount": 2000,
+      "description": "French words 268001-270000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 135,
+      "filename": "chunk-135.json",
+      "wordCount": 2000,
+      "description": "French words 270001-272000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 136,
+      "filename": "chunk-136.json",
+      "wordCount": 2000,
+      "description": "French words 272001-274000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 137,
+      "filename": "chunk-137.json",
+      "wordCount": 2000,
+      "description": "French words 274001-276000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 138,
+      "filename": "chunk-138.json",
+      "wordCount": 2000,
+      "description": "French words 276001-278000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 139,
+      "filename": "chunk-139.json",
+      "wordCount": 2000,
+      "description": "French words 278001-280000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 140,
+      "filename": "chunk-140.json",
+      "wordCount": 2000,
+      "description": "French words 280001-282000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 141,
+      "filename": "chunk-141.json",
+      "wordCount": 2000,
+      "description": "French words 282001-284000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 142,
+      "filename": "chunk-142.json",
+      "wordCount": 2000,
+      "description": "French words 284001-286000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 143,
+      "filename": "chunk-143.json",
+      "wordCount": 2000,
+      "description": "French words 286001-288000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 144,
+      "filename": "chunk-144.json",
+      "wordCount": 2000,
+      "description": "French words 288001-290000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 145,
+      "filename": "chunk-145.json",
+      "wordCount": 2000,
+      "description": "French words 290001-292000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 146,
+      "filename": "chunk-146.json",
+      "wordCount": 2000,
+      "description": "French words 292001-294000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 147,
+      "filename": "chunk-147.json",
+      "wordCount": 2000,
+      "description": "French words 294001-296000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 148,
+      "filename": "chunk-148.json",
+      "wordCount": 2000,
+      "description": "French words 296001-298000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 149,
+      "filename": "chunk-149.json",
+      "wordCount": 2000,
+      "description": "French words 298001-300000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 150,
+      "filename": "chunk-150.json",
+      "wordCount": 2000,
+      "description": "French words 300001-302000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 151,
+      "filename": "chunk-151.json",
+      "wordCount": 2000,
+      "description": "French words 302001-304000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 152,
+      "filename": "chunk-152.json",
+      "wordCount": 2000,
+      "description": "French words 304001-306000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 153,
+      "filename": "chunk-153.json",
+      "wordCount": 2000,
+      "description": "French words 306001-308000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 154,
+      "filename": "chunk-154.json",
+      "wordCount": 2000,
+      "description": "French words 308001-310000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 155,
+      "filename": "chunk-155.json",
+      "wordCount": 2000,
+      "description": "French words 310001-312000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 156,
+      "filename": "chunk-156.json",
+      "wordCount": 2000,
+      "description": "French words 312001-314000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 157,
+      "filename": "chunk-157.json",
+      "wordCount": 2000,
+      "description": "French words 314001-316000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 158,
+      "filename": "chunk-158.json",
+      "wordCount": 2000,
+      "description": "French words 316001-318000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 159,
+      "filename": "chunk-159.json",
+      "wordCount": 2000,
+      "description": "French words 318001-320000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 160,
+      "filename": "chunk-160.json",
+      "wordCount": 2000,
+      "description": "French words 320001-322000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 161,
+      "filename": "chunk-161.json",
+      "wordCount": 2000,
+      "description": "French words 322001-324000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 162,
+      "filename": "chunk-162.json",
+      "wordCount": 2000,
+      "description": "French words 324001-326000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 163,
+      "filename": "chunk-163.json",
+      "wordCount": 2000,
+      "description": "French words 326001-328000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 164,
+      "filename": "chunk-164.json",
+      "wordCount": 2000,
+      "description": "French words 328001-330000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 165,
+      "filename": "chunk-165.json",
+      "wordCount": 2000,
+      "description": "French words 330001-332000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 166,
+      "filename": "chunk-166.json",
+      "wordCount": 2000,
+      "description": "French words 332001-334000",
+      "source": "cdn"
+    },
+    {
+      "chunkId": 167,
+      "filename": "chunk-167.json",
+      "wordCount": 1690,
+      "description": "French words 334001-336000",
+      "source": "cdn"
+    }
+  ]
+}
